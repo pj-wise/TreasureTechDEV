@@ -1,0 +1,773 @@
+{
+  "meta": {
+    "siteName": "Treasure Tech",
+    "tagline": "Design & Development Studio",
+    "home": {
+      "title": "Treasure Tech — Web Design, Custom Software & Automation Studio",
+      "description": "Treasure Tech is a boutique design & development studio building custom websites, software, mobile apps and business automation, with SEO and multilingual builds included."
+    },
+    "services": {
+      "title": "Services — Website Development, Custom Software & Automation",
+      "description": "Website design and development, static website remakes, custom software, mobile apps, business automation, SEO and multilingual website development."
+    },
+    "portfolio": {
+      "title": "Portfolio — Selected Websites & Digital Work",
+      "description": "Selected websites by Treasure Tech for automotive, luxury and service businesses, built to look sharp, load fast and turn visitors into customers."
+    },
+    "pricing": {
+      "title": "Pricing — Website Remakes, Maintenance & Custom Websites",
+      "description": "Clear pricing: $500 static website remakes, $45/month maintenance, custom websites from $750, and custom software quoted by scope."
+    },
+    "about": {
+      "title": "About — A Design-Meets-Development Studio",
+      "description": "Why Treasure Tech exists: one studio for strategy, design and engineering, with clear communication and a focus on business results."
+    },
+    "contact": {
+      "title": "Contact — Start Your Project",
+      "description": "Tell us about your website, software or automation project. Call 847-809-9721 or email info@treasuretech.dev."
+    },
+    "notFound": {
+      "title": "Page not found"
+    }
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "primaryNav": "Primary",
+    "footerNav": "Footer",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "opensNewTab": "(opens in a new tab)",
+    "breadcrumb": "Breadcrumb"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "pricing": "Pricing",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Start a Project",
+    "menuLabel": "Menu",
+    "menuTagline": "Websites, software and automation, built with intent."
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "es": "Español",
+    "zh-CN": "简体中文"
+  },
+  "common": {
+    "startProject": "Start Your Project",
+    "viewWork": "View Our Work",
+    "viewPricing": "View Detailed Pricing",
+    "viewServices": "Explore All Services",
+    "viewPortfolio": "See the Full Portfolio",
+    "callUs": "Call {phone}",
+    "emailUs": "Email {email}",
+    "bookCall": "Request a Call",
+    "requestQuote": "Request a Quote",
+    "learnMore": "Learn more",
+    "from": "from",
+    "or": "or",
+    "included": "What's included",
+    "idealFit": "Ideal fit",
+    "notIncluded": "Not included",
+    "mobileCta": "Start a project",
+    "mobileCall": "Call"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Design & Development Studio",
+      "titleLead": "Your vision deserves an",
+      "titleAccent": "exceptional",
+      "titleTail": "digital presence.",
+      "subtitle": "Websites, software and automation designed to help your business stand out, earn trust and grow, built by a studio that sweats every detail.",
+      "servicesLabel": "What we build",
+      "services": {
+        "web": {
+          "title": "Website Design & Development",
+          "body": "Modern, high-performing websites built to convert."
+        },
+        "software": {
+          "title": "Custom Software",
+          "body": "Tailored solutions that fit your business, not the other way around."
+        },
+        "mobile": {
+          "title": "Mobile Applications",
+          "body": "Native or cross-platform apps that connect you with your customers anywhere."
+        },
+        "automation": {
+          "title": "Business Automation",
+          "body": "Streamline operations, save time and eliminate manual work."
+        },
+        "seo": {
+          "title": "SEO & Digital Growth",
+          "body": "Be found, stand out and attract the right customers."
+        },
+        "multilingual": {
+          "title": "Multilingual Experiences",
+          "body": "Engage a wider audience with English, Spanish and Mandarin Chinese support by default."
+        }
+      },
+      "topline": [
+        "Brand Identity",
+        "Digital Experience",
+        "Development"
+      ]
+    },
+    "pillars": [
+      "Design",
+      "Develop",
+      "Automate",
+      "Scale"
+    ],
+    "why": {
+      "eyebrow": "Why Treasure Tech",
+      "title": "Templates make you look like everyone else. We build the version of your business only you could have.",
+      "intro": "Every project is designed from a blank canvas and engineered on a modern stack. The result is a site that feels like your brand, loads fast and works hard every day.",
+      "pillars": [
+        {
+          "title": "Custom design, never templates",
+          "body": "Layout, typography and motion are shaped around your brand and your customers, not adapted from a theme thousands of others already use."
+        },
+        {
+          "title": "Fast, modern engineering",
+          "body": "Built with the same frameworks used by leading product teams, with optimized images, lean code and server rendering for speed."
+        },
+        {
+          "title": "Mobile-first by default",
+          "body": "Most of your visitors arrive on a phone. We design for the thumb first, then scale up to tablets, laptops and ultrawide displays."
+        },
+        {
+          "title": "Multilingual from day one",
+          "body": "Reach customers in English, Spanish, Chinese and more with properly localized pages, URLs and search metadata, not a bolt-on widget."
+        },
+        {
+          "title": "Performance & search built in",
+          "body": "Technical SEO, structured data, clean metadata and Core Web Vitals are part of the build, not an add-on you pay for later."
+        },
+        {
+          "title": "Automation that saves real hours",
+          "body": "Forms that route themselves, follow-ups that send on time, data that syncs. We connect the busywork so your team can focus on customers."
+        }
+      ]
+    },
+    "spotlight": {
+      "eyebrow": "Featured services",
+      "title": "Four ways we move your business forward.",
+      "items": {
+        "web": {
+          "title": "Website Design & Development",
+          "body": "Bespoke marketing sites engineered for speed, clarity and conversion, from first sketch to launch and beyond.",
+          "points": [
+            "Custom UI & art direction",
+            "Next-gen performance",
+            "Conversion-focused structure"
+          ]
+        },
+        "software": {
+          "title": "Custom Software",
+          "body": "Internal tools, client portals and dashboards built around how your business actually works.",
+          "points": [
+            "Portals & dashboards",
+            "Secure data & auth",
+            "Scales with your team"
+          ]
+        },
+        "automation": {
+          "title": "Business Automation",
+          "body": "Connect your forms, CRM, email and scheduling so leads and paperwork move without manual effort.",
+          "points": [
+            "Lead routing",
+            "Workflow integrations",
+            "Reporting on autopilot"
+          ]
+        },
+        "seo": {
+          "title": "SEO & Digital Growth",
+          "body": "Technical SEO, local search visibility and content structure that help the right customers find you.",
+          "points": [
+            "Technical & local SEO",
+            "Structured data",
+            "Analytics setup"
+          ]
+        }
+      }
+    },
+    "work": {
+      "eyebrow": "Selected work",
+      "title": "Proof, not promises.",
+      "intro": "A look at recent builds, from luxury automotive brands to service businesses. Each one is designed to feel premium and built to convert.",
+      "cta": "See the full portfolio"
+    },
+    "pricing": {
+      "eyebrow": "Transparent pricing",
+      "title": "Premium work, priced to be within reach.",
+      "intro": "Clear starting points so you can plan with confidence. Every quote is fixed before work begins.",
+      "remake": {
+        "label": "Static Website Remake",
+        "price": "$500",
+        "note": "one-time · + $25/year hosting",
+        "body": "A fast, modern refresh of a simple site. Up to 5 pages, ready in days."
+      },
+      "maintenance": {
+        "label": "Maintenance",
+        "price": "$45",
+        "note": "per month · or $60/hour as needed",
+        "body": "Updates, monitoring and small edits handled for you, so your site never goes stale."
+      },
+      "custom": {
+        "label": "Custom Websites",
+        "price": "$750+",
+        "note": "starting ranges by scope",
+        "body": "Strategy, consults, structured revisions and fully custom design and development."
+      },
+      "cta": "View detailed pricing"
+    },
+    "process": {
+      "eyebrow": "How we work",
+      "title": "A clear process, from first call to launch day.",
+      "intro": "No black boxes. You know what is happening, what comes next and what you will get at every step.",
+      "steps": [
+        {
+          "title": "Discovery & alignment",
+          "body": "We learn your business, customers and goals, then agree on scope, timeline and a fixed price before anything starts."
+        },
+        {
+          "title": "Strategy & structure",
+          "body": "Sitemaps, content priorities and conversion paths are mapped out so every page has a job to do."
+        },
+        {
+          "title": "Design & build",
+          "body": "Custom design comes to life in a modern codebase. You review real, clickable progress, not static mockups."
+        },
+        {
+          "title": "Launch & optimize",
+          "body": "We handle domains, deployment, analytics and search setup, then keep improving once real visitors arrive."
+        }
+      ]
+    },
+    "finalCta": {
+      "eyebrow": "Ready when you are",
+      "title": "Let’s build something that actually moves your business forward.",
+      "body": "Tell us where you are and where you want to be. You will hear back within one business day with honest next steps.",
+      "primary": "Let’s explore the possibilities",
+      "secondary": "See pricing"
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Everything your business needs to look sharp and run smarter online.",
+      "intro": "From an affordable site refresh to custom software, every engagement gets the same care: thoughtful design, clean engineering and clear communication."
+    },
+    "indexLabel": "Service index",
+    "items": {
+      "web": {
+        "title": "Website Design & Development",
+        "statement": "A website that looks like your business at its best and works like your best salesperson.",
+        "included": [
+          "Custom art direction and UI design",
+          "Responsive development for phones, tablets and desktops",
+          "Conversion-focused page structure and calls to action",
+          "Technical SEO, metadata and structured data",
+          "Performance optimization and accessible markup",
+          "Analytics and contact-form setup"
+        ],
+        "fit": "Businesses ready to replace an outdated or generic site with one that builds trust and generates leads.",
+        "cta": "Start a website project"
+      },
+      "remake": {
+        "title": "Static Website Remakes",
+        "statement": "Your existing content, rebuilt as a fast, modern site at a flat, affordable price.",
+        "included": [
+          "Modern redesign of up to 5 pages",
+          "Mobile-responsive layout",
+          "Contact form",
+          "Basic on-page SEO",
+          "Speed optimization",
+          "Launch support"
+        ],
+        "fit": "Small businesses with a simple site that works but looks dated, who want a quick, budget-friendly upgrade.",
+        "cta": "Request a remake"
+      },
+      "custom": {
+        "title": "Custom Websites",
+        "statement": "Fully bespoke sites shaped through planning, consultation and collaborative revisions.",
+        "included": [
+          "Discovery sessions and site planning",
+          "Content strategy support",
+          "Custom design system and components",
+          "Structured revision rounds",
+          "Advanced interactions and integrations",
+          "Launch, training and handoff"
+        ],
+        "fit": "Brands that want a distinctive presence and a partner involved in shaping the strategy, not just the pixels.",
+        "cta": "Plan a custom site"
+      },
+      "software": {
+        "title": "Custom Software",
+        "statement": "Tools built around the way your business actually works, not the other way around.",
+        "included": [
+          "Internal tools and admin dashboards",
+          "Customer and client portals",
+          "Quoting, booking and inventory systems",
+          "Secure authentication and roles",
+          "Database design and API integrations",
+          "Ongoing iteration as you grow"
+        ],
+        "fit": "Teams outgrowing spreadsheets or juggling disconnected apps to run day-to-day operations.",
+        "cta": "Discuss a software build"
+      },
+      "mobile": {
+        "title": "Mobile Applications",
+        "statement": "Polished iOS, Android and installable web apps your customers will actually keep on their home screen.",
+        "included": [
+          "Product scoping and UX flows",
+          "Cross-platform app development",
+          "Installable progressive web apps",
+          "Push notifications and offline support",
+          "Backend and API integration",
+          "App store submission guidance"
+        ],
+        "fit": "Businesses that want a direct channel to customers or a mobile tool for staff in the field.",
+        "cta": "Talk about an app"
+      },
+      "automation": {
+        "title": "Business Automation",
+        "statement": "Hand off the repetitive work, so your time goes to customers instead of copy-paste.",
+        "included": [
+          "Lead capture and instant routing",
+          "CRM, email and calendar integrations",
+          "Automated follow-ups and reminders",
+          "Document and invoice generation",
+          "Data syncing between your tools",
+          "Simple dashboards and reports"
+        ],
+        "fit": "Owners and teams losing hours each week to manual data entry, follow-ups and admin.",
+        "cta": "Automate a workflow"
+      },
+      "seo": {
+        "title": "SEO & Digital Growth",
+        "statement": "Get found by the customers already searching for what you offer.",
+        "included": [
+          "Technical SEO audit and fixes",
+          "Local search and Google Business Profile guidance",
+          "Structured data (JSON-LD)",
+          "Page speed and Core Web Vitals",
+          "Keyword-informed page structure",
+          "Analytics and search console setup"
+        ],
+        "fit": "Businesses with a good site that is not showing up where it should in search results.",
+        "cta": "Improve my visibility"
+      },
+      "multilingual": {
+        "title": "Multilingual Experiences",
+        "statement": "Speak your customers’ language, with localized pages, URLs and search metadata.",
+        "included": [
+          "Localized routing and URLs",
+          "Accessible language switcher",
+          "hreflang and per-language metadata",
+          "Translation workflow guidance",
+          "Locale-aware formatting",
+          "Support for English, Spanish, Chinese and more"
+        ],
+        "fit": "Businesses serving multilingual communities or expanding into new markets.",
+        "cta": "Go multilingual"
+      },
+      "maintenance": {
+        "title": "Maintenance & Support",
+        "statement": "Your site stays fast, secure and current, without you having to think about it.",
+        "included": [
+          "Content and image updates",
+          "Dependency and security updates",
+          "Uptime and performance monitoring",
+          "Backups and recovery",
+          "Small design tweaks",
+          "Priority support"
+        ],
+        "fit": "Anyone who would rather run their business than manage a website.",
+        "cta": "Choose a plan"
+      }
+    },
+    "cta": {
+      "title": "Not sure which service fits?",
+      "body": "Describe the problem you want solved. We will recommend the simplest path, even if it is the smallest package."
+    }
+  },
+  "pricing": {
+    "hero": {
+      "eyebrow": "Pricing",
+      "title": "Honest pricing for premium work.",
+      "intro": "Clear starting points for every kind of project. Your final quote is fixed in writing before any work begins, with no surprise invoices."
+    },
+    "remake": {
+      "eyebrow": "Affordable refresh",
+      "title": "Static Website Remake",
+      "price": "$500",
+      "priceNote": "one-time",
+      "hosting": "+ $25/year hosting",
+      "body": "A streamlined, flat-rate refresh for simple static websites. We rebuild your existing content into a modern, fast and mobile-friendly site. No consultations or revision cycles, which is how we keep the price this low.",
+      "includedTitle": "Included",
+      "included": [
+        "Up to 5 pages",
+        "Mobile responsive",
+        "Modern redesign",
+        "Contact form",
+        "Basic on-page SEO",
+        "Speed optimization",
+        "Launch support"
+      ],
+      "excludedTitle": "Not included",
+      "excluded": [
+        "Consultation-heavy planning",
+        "Extensive content writing",
+        "Multiple revision rounds",
+        "Advanced backend functionality"
+      ],
+      "cta": "Request a remake"
+    },
+    "maintenance": {
+      "eyebrow": "Keep it sharp",
+      "title": "Maintenance options",
+      "intro": "Websites need care after launch. Choose the plan that matches how often things change in your business.",
+      "monthly": {
+        "badge": "Best value",
+        "title": "Monthly Maintenance",
+        "price": "$45",
+        "unit": "/month",
+        "body": "A discounted, predictable rate for ongoing care. Ideal if you update hours, offers or content regularly.",
+        "included": [
+          "Up to 1 hour of edits and updates each month",
+          "Security and dependency updates",
+          "Uptime and performance monitoring",
+          "Regular backups",
+          "Priority response times"
+        ],
+        "cta": "Start monthly care"
+      },
+      "hourly": {
+        "title": "As-Needed Maintenance",
+        "price": "$60",
+        "unit": "/hour",
+        "body": "Pay only when you need something. Best for sites that rarely change.",
+        "included": [
+          "Billed in 30-minute increments",
+          "No monthly commitment",
+          "Standard response times",
+          "Same quality of work"
+        ],
+        "cta": "Request an update"
+      },
+      "compare": "The monthly plan works out to $45 for an hour of work that costs $60 as needed, plus monitoring, backups and priority response included. If you expect more than one change a month, monthly care saves you money."
+    },
+    "custom": {
+      "eyebrow": "Fully custom",
+      "title": "Custom Website pricing",
+      "intro": "Rough starting ranges that depend on scope, page count and features. Affordable California pricing for genuinely custom work.",
+      "includesTitle": "Every custom build includes",
+      "includes": [
+        "Planning",
+        "Consults",
+        "Structured revisions",
+        "Content strategy support",
+        "Deeper custom design & development"
+      ],
+      "tiers": {
+        "starter": {
+          "title": "Custom Starter Website",
+          "range": "$750 – $1,200",
+          "body": "A focused, fully custom site for new or small businesses that need a strong first impression.",
+          "points": [
+            "Up to ~5 custom pages",
+            "Custom visual direction",
+            "Lead capture form",
+            "On-page SEO foundation"
+          ]
+        },
+        "business": {
+          "badge": "Recommended",
+          "title": "Custom Business Website",
+          "range": "$1,500 – $2,500",
+          "body": "A complete marketing site for established businesses ready to compete on quality.",
+          "points": [
+            "Expanded page set",
+            "Service and location pages",
+            "Advanced animations",
+            "Analytics and integrations"
+          ]
+        },
+        "growth": {
+          "title": "Custom Growth Website",
+          "range": "$3,000 – $4,500",
+          "body": "For brands investing in growth: deeper strategy, multilingual content and automation-ready infrastructure.",
+          "points": [
+            "Multilingual support",
+            "CMS or content tooling",
+            "Automation hooks",
+            "Conversion optimization"
+          ]
+        }
+      },
+      "disclaimer": "Ranges are starting estimates. Your quote is based on your actual scope and is confirmed before work begins.",
+      "cta": "Get a custom quote"
+    },
+    "software": {
+      "eyebrow": "Software & apps",
+      "title": "Custom software, automation & mobile apps",
+      "price": "Custom quoted based on scope",
+      "body": "Automations, internal tools, customer portals and mobile apps vary widely in complexity. We start with a short discovery call, then provide a clear, itemized proposal so you know exactly what you are getting and why.",
+      "examples": [
+        "Workflow automations",
+        "Internal tools & dashboards",
+        "Client portals",
+        "Mobile & installable web apps"
+      ],
+      "cta": "Scope my project"
+    },
+    "faq": {
+      "title": "Common questions",
+      "items": [
+        {
+          "q": "What is the difference between a remake and a custom website?",
+          "a": "A remake rebuilds your existing content into a modern design at a flat rate, without consultations or revision rounds. A custom website includes planning, consults, content strategy support and structured revisions, so the result is shaped around your goals."
+        },
+        {
+          "q": "Do you require a deposit?",
+          "a": "Projects typically begin with a deposit, with the balance due at launch. Payment terms are spelled out in your written quote."
+        },
+        {
+          "q": "Who owns the website when it is finished?",
+          "a": "You do. Once the project is paid in full, the content and design are yours."
+        },
+        {
+          "q": "Can I start with a remake and upgrade later?",
+          "a": "Yes. Many clients start with a remake and add custom pages, multilingual support or automation as they grow."
+        }
+      ]
+    }
+  },
+  "portfolio": {
+    "hero": {
+      "eyebrow": "Portfolio",
+      "title": "Work that looks the part and performs like it.",
+      "intro": "Selected builds for automotive, luxury and service brands. Open any project to see the live site."
+    },
+    "filterLabel": "Filter projects by category",
+    "filters": {
+      "all": "All work",
+      "automotive": "Automotive",
+      "services": "Services",
+      "personal": "Personal brand"
+    },
+    "count": "{count, plural, one {# project} other {# projects}}",
+    "viewProject": "View project",
+    "liveSite": "Live site",
+    "visit": "Visit {name}",
+    "projects": {
+      "concours-garage": {
+        "category": "Automotive / Luxury Storage",
+        "summary": "Premium collector and exotic car storage, detailing and concierge care concept."
+      },
+      "equinox-tinting": {
+        "category": "Automotive Services",
+        "summary": "Conversion-focused site for window tint, ceramic coating and residential/commercial film services."
+      },
+      "indvl-auto": {
+        "category": "Automotive Restyling",
+        "summary": "Luxury automotive restyling and customization concept."
+      },
+      "pj-wise": {
+        "category": "Personal Portfolio",
+        "summary": "Personal engineering portfolio with a bold, tech-forward identity."
+      },
+      "ntense-car-wraps": {
+        "category": "Automotive Wraps",
+        "summary": "Vehicle wraps, PPF, ceramic coating and detailing website."
+      },
+      "allcar": {
+        "category": "Automotive",
+        "summary": "Automotive-focused web project."
+      },
+      "hyatt-services": {
+        "category": "Services",
+        "summary": "Service business website concept."
+      },
+      "debbie-motors": {
+        "category": "Automotive Specialist",
+        "summary": "Luxury/exotic automobile specialist website with premium positioning."
+      }
+    },
+    "cta": {
+      "title": "Your business could be next.",
+      "body": "Whether you need a fast remake or a fully custom build, let us show you what it could look like."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About Treasure Tech",
+      "title": "Where design discipline meets engineering depth.",
+      "intro": "Treasure Tech is a boutique studio for businesses that want their digital presence to be as good as the work they do. We design, build and support every project ourselves, from the first conversation to long after launch."
+    },
+    "philosophy": {
+      "eyebrow": "Philosophy",
+      "title": "Intentional by default.",
+      "body": "Every element on a page should earn its place. We remove what does not help a customer decide, and polish what does until it feels effortless. That restraint is what makes a site feel premium."
+    },
+    "principles": {
+      "eyebrow": "What we stand for",
+      "items": [
+        {
+          "title": "Design meets development",
+          "body": "The people who design your site also engineer it. Nothing is lost in a handoff, and every animation, layout and interaction ships exactly as intended."
+        },
+        {
+          "title": "Why custom matters",
+          "body": "Your website is often the first impression a customer has of you. A custom build communicates the same care you put into your own work, and templates rarely do."
+        },
+        {
+          "title": "Results over aesthetics",
+          "body": "Beautiful is the baseline. We measure success by calls, bookings and inquiries, and structure every page around the action you want visitors to take."
+        },
+        {
+          "title": "Quality, speed & performance",
+          "body": "Modern frameworks, optimized assets and accessible markup mean your site is fast, inclusive and built to last, not rebuilt in two years."
+        },
+        {
+          "title": "Communication you can count on",
+          "body": "Clear timelines, plain-language updates and a real person on the other end. You will always know where your project stands."
+        },
+        {
+          "title": "Boutique, not basic",
+          "body": "We work with a small number of clients at a time. You get the attention of a local studio with the capability to build serious digital products."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "The approach",
+      "title": "Small studio. Serious capability.",
+      "body": "We pair a designer’s eye with a developer’s toolkit. That means the same studio can refresh a five-page site this week and architect a customer portal next month, with the same standard of craft on both."
+    },
+    "cta": {
+      "title": "Let’s see what we can build together.",
+      "body": "Start with a short conversation. No pressure, no jargon, just a clear plan."
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Tell us what you are building.",
+      "intro": "Share a few details and we will reply within one business day with honest next steps, a recommended path and a clear price range."
+    },
+    "direct": {
+      "title": "Prefer to talk directly?",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "responseTitle": "What happens next",
+      "steps": [
+        "We review your details and reply within one business day.",
+        "A short call to confirm goals, scope and timeline.",
+        "You receive a fixed, written quote. No obligation."
+      ]
+    },
+    "form": {
+      "title": "Project inquiry",
+      "requiredNote": "Fields marked * are required.",
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Phone",
+      "phoneHint": "Optional, if you prefer a call.",
+      "company": "Business name",
+      "companyHint": "Optional",
+      "projectType": "Project type",
+      "projectTypePlaceholder": "Select a project type",
+      "projectTypes": {
+        "remake": "Static website remake",
+        "custom": "Custom website",
+        "software": "Custom software",
+        "mobile": "Mobile app",
+        "automation": "Business automation",
+        "seo": "SEO & growth",
+        "maintenance": "Maintenance plan",
+        "other": "Something else"
+      },
+      "services": "Services needed",
+      "servicesHint": "Select any that apply.",
+      "serviceOptions": {
+        "design": "Design",
+        "development": "Development",
+        "seo": "SEO",
+        "multilingual": "Multilingual",
+        "automation": "Automation",
+        "maintenance": "Maintenance"
+      },
+      "budget": "Budget range",
+      "budgetPlaceholder": "Select a range",
+      "budgets": {
+        "under1k": "Under $1,000",
+        "1to2_5k": "$1,000 – $2,500",
+        "2_5to5k": "$2,500 – $5,000",
+        "5kplus": "$5,000+",
+        "unsure": "Not sure yet"
+      },
+      "timeline": "Timeline",
+      "timelinePlaceholder": "Select a timeline",
+      "timelines": {
+        "asap": "As soon as possible",
+        "1to3": "1–3 months",
+        "3plus": "3+ months",
+        "flexible": "Flexible"
+      },
+      "message": "Project details",
+      "messagePlaceholder": "What are you looking to build or improve? Links to your current site are welcome.",
+      "consent": "You can reach me about this inquiry by email or phone.",
+      "submit": "Send inquiry",
+      "submitting": "Sending…",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailInvalid": "Please enter a valid email address.",
+        "phoneInvalid": "Please enter a valid phone number.",
+        "projectTypeRequired": "Please choose a project type.",
+        "messageShort": "Please add a little more detail (at least 20 characters).",
+        "messageLong": "Please keep your message under 4,000 characters.",
+        "consentRequired": "Please confirm we may contact you.",
+        "summary": "Please fix {count, plural, one {# field} other {# fields}} below."
+      },
+      "success": {
+        "title": "Inquiry received.",
+        "body": "Thank you, {name}. We will reply within one business day. If it is urgent, call {phone}.",
+        "again": "Send another inquiry"
+      },
+      "failure": {
+        "title": "Your message could not be sent.",
+        "body": "Something went wrong on our side. Please try again, or reach us directly at {email} or {phone}."
+      }
+    }
+  },
+  "footer": {
+    "statement": "A boutique design & development studio building websites, software and automation for businesses that care about the details.",
+    "navTitle": "Studio",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "languageTitle": "Language",
+    "rights": "© {year} Treasure Tech Design & Development. All rights reserved.",
+    "backToTop": "Back to top",
+    "serviceLinks": [
+      "Website Design & Development",
+      "Custom Software",
+      "Mobile Applications",
+      "Business Automation",
+      "SEO & Digital Growth",
+      "Multilingual Experiences"
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "This page took a wrong turn.",
+    "body": "The page you are looking for does not exist or has moved.",
+    "home": "Back to home"
+  },
+  "pwa": {
+    "offline": "You are offline. Some content may be unavailable."
+  }
+}

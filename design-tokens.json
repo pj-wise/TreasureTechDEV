@@ -1,0 +1,83 @@
+{
+  "$description": "Treasure Tech design tokens. Source of truth for the visual system; implemented as CSS variables in src/app/globals.css (@theme). Keep both in sync.",
+  "color": {
+    "background": { "value": "#050505", "css": "--color-ink", "use": "Page background" },
+    "surface": { "value": "#0B0B0D", "css": "--color-surface", "use": "Alternating section bands" },
+    "elevated": { "value": "#121214", "css": "--color-elevated", "use": "Menus, popovers, raised panels" },
+    "textPrimary": { "value": "#FFFFFF", "css": "--color-fg" },
+    "textSecondary": { "value": "#CFCFCF", "css": "--color-fg-2", "contrastOnBackground": "13.1:1" },
+    "textMuted": { "value": "#8E8E93", "css": "--color-muted", "contrastOnBackground": "6.25:1", "note": "AA for body text on #050505 (6.25:1) through #121214 (5.74:1)" },
+    "brandOrange": { "value": "#FD6219", "css": "--color-brand", "contrastOnBackground": "6.73:1", "note": "Safe for text of any size on dark backgrounds. On orange fills use #050505 text (6.73:1; 5.5:1 at the darkest gradient stop)." },
+    "orangeBright": { "value": "#FF7A1F", "css": "--color-brand-bright", "use": "Highlights, focus rings, gradient top" },
+    "orangeDeep": { "value": "#C94A11", "css": "--color-brand-deep", "use": "Glow falloff, gradient base" },
+    "borderSubtle": { "value": "rgba(255,255,255,0.10)", "css": "--color-line" },
+    "borderStrong": { "value": "rgba(255,255,255,0.18)", "css": "--color-line-strong" },
+    "error": { "value": "#FF8A8A", "use": "Form error text (8.98:1 on #050505)" }
+  },
+  "gradient": {
+    "primaryButton": "linear-gradient(180deg, #FF7A1F 0%, #FD6219 55%, #E5560F 100%)",
+    "headlineAccent": "linear-gradient(180deg, #FF7A1F, #FD6219 60%, #E5560F)",
+    "panelEdge": "linear-gradient(90deg, transparent, rgba(253,98,25,0.8), transparent)"
+  },
+  "typography": {
+    "fontFamily": {
+      "display": "Sora (700/800), fallback: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, system-ui",
+      "body": "Inter, fallback: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, system-ui"
+    },
+    "scale": {
+      "heroDisplay": "clamp(2.6rem, 5.4vw, 5.6rem) / 0.98 / -0.035em / 800",
+      "pageTitle": "clamp(2.5rem, 6.2vw, 5.5rem) / 1.02 / -0.025em / 700",
+      "sectionTitle": "clamp(2rem, 4.4vw, 3.6rem) / 1.05 / -0.025em / 700",
+      "cardTitle": "1.5rem–2rem / 1.2 / 700",
+      "lead": "1.125rem–1.25rem / 1.65",
+      "body": "1rem / 1.6",
+      "label": "0.75rem / uppercase / tracking 0.28em / 600 (0.12–0.16em for zh-CN)"
+    },
+    "cjk": "Headings in zh-CN use letter-spacing 0.01em and line-height 1.22"
+  },
+  "spacing": {
+    "base": "8px",
+    "scale": [4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96, 128, 152],
+    "sectionPadding": "clamp(5rem, 11vw, 9.5rem)",
+    "containerMax": "1440px (1680px ≥ 1920px)",
+    "containerGutter": "clamp(1.25rem, 4vw, 3.5rem)",
+    "grid": "12 columns on desktop (lg ≥ 1024px), single column below md"
+  },
+  "radius": {
+    "xs": "2px",
+    "sm": "4px",
+    "md": "8px — panels",
+    "button": "6px",
+    "tile": "10px — icon tiles, project frames",
+    "pill": "9999px — filter chips only"
+  },
+  "shadow": {
+    "glow": "0 0 0 1px rgba(253,98,25,0.45), 0 10px 40px -8px rgba(253,98,25,0.55)",
+    "glowSm": "0 0 24px -6px rgba(253,98,25,0.6)",
+    "panel": "inset 0 1px 0 rgba(255,255,255,0.06), 0 30px 60px -30px rgba(0,0,0,0.9)",
+    "buttonPrimary": "0 0 0 1px rgba(253,98,25,0.6), 0 12px 40px -10px rgba(253,98,25,0.7)"
+  },
+  "motion": {
+    "easing": {
+      "outExpo": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "inOutQuart": "cubic-bezier(0.76, 0, 0.24, 1)"
+    },
+    "duration": {
+      "micro": "200–300ms (hover, color)",
+      "ui": "500ms (underline draw, card glow)",
+      "reveal": "1.1s on load; scroll-driven (animation-timeline: view()) below the fold",
+      "menu": "700ms clip-path panel reveal",
+      "ambient": "9s float, 3.2s star twinkle, 60s dot-wave drift"
+    },
+    "smoothScroll": "Lenis duration 1.1 — disabled for reduced motion and coarse pointers",
+    "reducedMotion": "All decorative animation and reveals disabled; content always visible"
+  },
+  "breakpoints": {
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px",
+    "3xl": "1920px"
+  }
+}

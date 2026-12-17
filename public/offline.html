@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<title>Offline · Treasure Tech</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#050505;color:#fff;font:16px/1.6 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding:2rem}
+  main{max-width:34rem;width:100%}
+  svg{width:64px;height:64px}
+  .label{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#cfcfcf;display:flex;align-items:center;gap:.75rem;margin-top:2rem}
+  .label::before{content:"";width:24px;height:1px;background:#FD6219}
+  h1{font-size:clamp(2rem,6vw,3rem);line-height:1.05;margin:.75rem 0 1rem;letter-spacing:-.02em}
+  p{color:#cfcfcf;margin:.25rem 0}
+  .bar{width:64px;height:3px;border-radius:3px;background:#FD6219;margin:1.5rem 0}
+  button{margin-top:2rem;height:52px;padding:0 1.75rem;border:0;border-radius:6px;font:600 .8rem/1 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#050505;background:linear-gradient(180deg,#FF7A1F,#FD6219 55%,#E5560F);box-shadow:0 12px 40px -10px rgba(253,98,25,.7);cursor:pointer}
+  button:focus-visible{outline:2px solid #FF7A1F;outline-offset:4px}
+  a{color:#FD6219}
+  .contact{margin-top:2rem;font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 240 240" fill="none" role="img" aria-label="Treasure Tech">  <path d="M42 60H193L178 85H20Z" fill="#FFFFFF"/>  <path d="M27 95H99V230L72 203V120H47Z" fill="#FFFFFF"/>  <path d="M101 95H161L146 120H128V203L101 230Z" fill="#FD6219"/>  <path d="M38 128C14 160 18 190 62 192C116 195 178 150 203 96C214 72 210 52 192 44C206 54 206 72 194 96C168 146 110 182 66 180C36 179 26 160 38 128Z" fill="#FD6219"/>  <path d="M203 14L207.5 32L224 36L207.5 40L203 58L198.5 40L182 36L198.5 32Z" fill="#FD6219"/>  <path d="M116 50C142 40 172 35 202 35L196 41C170 42 146 46 120 54Z" fill="#FD6219"/></svg>
+  <p class="label">Offline · Sin conexión · 离线</p>
+  <h1>You’re offline.</h1>
+  <p>Check your connection and try again.</p>
+  <p lang="es">Estás sin conexión. Revisa tu conexión e inténtalo de nuevo.</p>
+  <p lang="zh-CN">您当前处于离线状态，请检查网络后重试。</p>
+  <div class="bar" aria-hidden="true"></div>
+  <p class="contact">info@treasuretech.dev · 847-809-9721</p>
+  <button type="button" onclick="location.reload()">Retry · Reintentar · 重试</button>
+</main>
+</body>
+</html>

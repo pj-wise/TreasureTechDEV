@@ -1,0 +1,773 @@
+{
+  "meta": {
+    "siteName": "Treasure Tech",
+    "tagline": "Estudio de diseño y desarrollo",
+    "home": {
+      "title": "Treasure Tech — Diseño web, software a medida y automatización",
+      "description": "Estudio boutique de diseño web y desarrollo: sitios web, software a medida, apps móviles y automatización, con SEO y soporte multilingüe incluidos."
+    },
+    "services": {
+      "title": "Servicios — Desarrollo de sitios web, software y automatización",
+      "description": "Diseño y desarrollo de sitios web, rediseño de sitios estáticos, software a medida, apps móviles, automatización de negocios, SEO y sitios multilingües."
+    },
+    "portfolio": {
+      "title": "Portafolio — Sitios web y proyectos digitales destacados",
+      "description": "Sitios web de Treasure Tech para negocios automotrices, de lujo y de servicios: diseño impecable, carga rápida y visitantes que se convierten en clientes."
+    },
+    "pricing": {
+      "title": "Precios — Rediseño web, mantenimiento y sitios a medida",
+      "description": "Precios claros: rediseño de sitio estático por $500, mantenimiento por $45/mes, sitios web a medida desde $750 y software a medida según alcance."
+    },
+    "about": {
+      "title": "Nosotros — Donde el diseño se une al desarrollo",
+      "description": "Por qué existe Treasure Tech: un solo estudio para estrategia, diseño web y desarrollo, con comunicación clara y enfoque en resultados de negocio."
+    },
+    "contact": {
+      "title": "Contacto — Comienza tu proyecto",
+      "description": "Cuéntanos sobre tu proyecto de diseño web, software o automatización. Llama al 847-809-9721 o escribe a info@treasuretech.dev."
+    },
+    "notFound": {
+      "title": "Página no encontrada"
+    }
+  },
+  "a11y": {
+    "skipToContent": "Saltar al contenido principal",
+    "primaryNav": "Principal",
+    "footerNav": "Pie de página",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "opensNewTab": "(se abre en una pestaña nueva)",
+    "breadcrumb": "Ruta de navegación"
+  },
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "portfolio": "Portafolio",
+    "pricing": "Precios",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "cta": "Inicia un proyecto",
+    "menuLabel": "Menú",
+    "menuTagline": "Sitios web, software y automatización, creados con intención."
+  },
+  "language": {
+    "label": "Idioma",
+    "en": "English",
+    "es": "Español",
+    "zh-CN": "简体中文"
+  },
+  "common": {
+    "startProject": "Comienza tu proyecto",
+    "viewWork": "Ver nuestro trabajo",
+    "viewPricing": "Ver precios detallados",
+    "viewServices": "Explorar todos los servicios",
+    "viewPortfolio": "Ver el portafolio completo",
+    "callUs": "Llama al {phone}",
+    "emailUs": "Escribe a {email}",
+    "bookCall": "Solicita una llamada",
+    "requestQuote": "Solicita una cotización",
+    "learnMore": "Más información",
+    "from": "desde",
+    "or": "o",
+    "included": "Qué incluye",
+    "idealFit": "Ideal para",
+    "notIncluded": "No incluye",
+    "mobileCta": "Inicia un proyecto",
+    "mobileCall": "Llamar"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Estudio de diseño y desarrollo",
+      "titleLead": "Tu visión merece una presencia digital",
+      "titleAccent": "excepcional",
+      "titleTail": "que marque la diferencia.",
+      "subtitle": "Sitios web, software y automatización diseñados para que tu negocio destaque, genere confianza y crezca, creados por un estudio obsesionado con cada detalle.",
+      "servicesLabel": "Lo que creamos",
+      "services": {
+        "web": {
+          "title": "Diseño y desarrollo web",
+          "body": "Sitios web modernos y de alto rendimiento, hechos para convertir."
+        },
+        "software": {
+          "title": "Software a medida",
+          "body": "Soluciones que se adaptan a tu negocio, y no al revés."
+        },
+        "mobile": {
+          "title": "Aplicaciones móviles",
+          "body": "Apps nativas o multiplataforma que te conectan con tus clientes donde estén."
+        },
+        "automation": {
+          "title": "Automatización de negocios",
+          "body": "Optimiza tus operaciones, ahorra tiempo y elimina el trabajo manual."
+        },
+        "seo": {
+          "title": "SEO y crecimiento digital",
+          "body": "Haz que te encuentren, destaca y atrae a los clientes correctos."
+        },
+        "multilingual": {
+          "title": "Experiencias multilingües",
+          "body": "Llega a más personas con soporte en inglés, español y chino mandarín incluido de serie."
+        }
+      },
+      "topline": [
+        "Identidad de marca",
+        "Experiencia digital",
+        "Desarrollo"
+      ]
+    },
+    "pillars": [
+      "Diseñar",
+      "Desarrollar",
+      "Automatizar",
+      "Escalar"
+    ],
+    "why": {
+      "eyebrow": "Por qué Treasure Tech",
+      "title": "Las plantillas te hacen ver como todos los demás. Nosotros creamos la versión de tu negocio que solo tú podrías tener.",
+      "intro": "Cada proyecto se diseña desde cero y se construye con tecnología moderna. El resultado: un sitio que se siente como tu marca, carga rápido y trabaja duro todos los días.",
+      "pillars": [
+        {
+          "title": "Diseño a medida, nunca plantillas",
+          "body": "La estructura, la tipografía y las animaciones se adaptan a tu marca y a tus clientes, no a un tema que miles de negocios ya usan."
+        },
+        {
+          "title": "Ingeniería rápida y moderna",
+          "body": "Usamos los mismos frameworks que los equipos de producto líderes, con imágenes optimizadas, código ligero y renderizado en servidor para máxima velocidad."
+        },
+        {
+          "title": "Pensado primero para móvil",
+          "body": "La mayoría de tus visitantes llegan desde un teléfono. Diseñamos primero para el pulgar y luego escalamos a tablets, laptops y pantallas ultrapanorámicas."
+        },
+        {
+          "title": "Multilingüe desde el primer día",
+          "body": "Llega a clientes en inglés, español, chino y más, con páginas, URLs y metadatos de búsqueda bien localizados, no con un widget añadido a última hora."
+        },
+        {
+          "title": "Rendimiento y SEO integrados",
+          "body": "SEO técnico, datos estructurados, metadatos limpios y Core Web Vitals forman parte del desarrollo, no son un extra que pagas después."
+        },
+        {
+          "title": "Automatización que ahorra horas reales",
+          "body": "Formularios que se enrutan solos, seguimientos que se envían a tiempo, datos que se sincronizan. Conectamos las tareas repetitivas para que tu equipo se enfoque en los clientes."
+        }
+      ]
+    },
+    "spotlight": {
+      "eyebrow": "Servicios destacados",
+      "title": "Cuatro formas de impulsar tu negocio.",
+      "items": {
+        "web": {
+          "title": "Diseño y desarrollo web",
+          "body": "Sitios web a la medida, construidos para ser rápidos, claros y convertir, desde el primer boceto hasta el lanzamiento y más allá.",
+          "points": [
+            "Interfaz y dirección de arte a medida",
+            "Rendimiento de última generación",
+            "Estructura enfocada en conversión"
+          ]
+        },
+        "software": {
+          "title": "Software a medida",
+          "body": "Herramientas internas, portales de clientes y dashboards creados según cómo funciona realmente tu negocio.",
+          "points": [
+            "Portales y dashboards",
+            "Datos y autenticación seguros",
+            "Crece con tu equipo"
+          ]
+        },
+        "automation": {
+          "title": "Automatización de negocios",
+          "body": "Conecta tus formularios, CRM, correo y agenda para que los prospectos y el papeleo avancen sin esfuerzo manual.",
+          "points": [
+            "Enrutamiento de prospectos",
+            "Integración de flujos de trabajo",
+            "Reportes en piloto automático"
+          ]
+        },
+        "seo": {
+          "title": "SEO y crecimiento digital",
+          "body": "SEO técnico, visibilidad en búsquedas locales y estructura de contenido para que los clientes correctos te encuentren.",
+          "points": [
+            "SEO técnico y local",
+            "Datos estructurados",
+            "Configuración de analítica"
+          ]
+        }
+      }
+    },
+    "work": {
+      "eyebrow": "Trabajo seleccionado",
+      "title": "Resultados, no promesas.",
+      "intro": "Un vistazo a proyectos recientes, desde marcas automotrices de lujo hasta negocios de servicios. Cada uno está diseñado para sentirse premium y construido para convertir.",
+      "cta": "Ver el portafolio completo"
+    },
+    "pricing": {
+      "eyebrow": "Precios transparentes",
+      "title": "Trabajo premium, a un precio a tu alcance.",
+      "intro": "Precios de partida claros para que planifiques con confianza. Cada cotización queda fija antes de empezar.",
+      "remake": {
+        "label": "Rediseño de sitio estático",
+        "price": "$500",
+        "note": "pago único · + $25/año de hosting",
+        "body": "Una renovación rápida y moderna de un sitio sencillo. Hasta 5 páginas, lista en días."
+      },
+      "maintenance": {
+        "label": "Mantenimiento",
+        "price": "$45",
+        "note": "al mes · o $60/hora según necesidad",
+        "body": "Actualizaciones, monitoreo y pequeños cambios a cargo nuestro, para que tu sitio nunca se quede atrás."
+      },
+      "custom": {
+        "label": "Sitios web a medida",
+        "price": "$750+",
+        "note": "rangos iniciales según alcance",
+        "body": "Estrategia, asesorías, revisiones estructuradas y diseño y desarrollo totalmente a medida."
+      },
+      "cta": "Ver precios detallados"
+    },
+    "process": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Un proceso claro, de la primera llamada al día del lanzamiento.",
+      "intro": "Sin cajas negras. En cada paso sabes qué está pasando, qué sigue y qué vas a recibir.",
+      "steps": [
+        {
+          "title": "Descubrimiento y alineación",
+          "body": "Conocemos tu negocio, tus clientes y tus metas, y acordamos alcance, plazos y un precio fijo antes de empezar."
+        },
+        {
+          "title": "Estrategia y estructura",
+          "body": "Definimos el mapa del sitio, las prioridades de contenido y las rutas de conversión para que cada página cumpla una función."
+        },
+        {
+          "title": "Diseño y desarrollo",
+          "body": "El diseño a medida cobra vida en un código moderno. Revisas avances reales y navegables, no maquetas estáticas."
+        },
+        {
+          "title": "Lanzamiento y optimización",
+          "body": "Nos encargamos de dominios, despliegue, analítica y configuración de búsqueda, y seguimos mejorando cuando llegan visitantes reales."
+        }
+      ]
+    },
+    "finalCta": {
+      "eyebrow": "Listos cuando tú lo estés",
+      "title": "Creemos algo que de verdad impulse tu negocio.",
+      "body": "Cuéntanos dónde estás y a dónde quieres llegar. Te responderemos en un día hábil con próximos pasos honestos.",
+      "primary": "Exploremos las posibilidades",
+      "secondary": "Ver precios"
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "Servicios",
+      "title": "Todo lo que tu negocio necesita para verse impecable y operar mejor en línea.",
+      "intro": "Desde una renovación accesible hasta software a medida, cada proyecto recibe el mismo cuidado: diseño bien pensado, ingeniería limpia y comunicación clara."
+    },
+    "indexLabel": "Índice de servicios",
+    "items": {
+      "web": {
+        "title": "Diseño y desarrollo web",
+        "statement": "Un sitio web que muestra tu negocio en su mejor versión y trabaja como tu mejor vendedor.",
+        "included": [
+          "Dirección de arte y diseño de interfaz a medida",
+          "Desarrollo responsivo para teléfonos, tablets y computadoras",
+          "Estructura de páginas y llamadas a la acción enfocadas en conversión",
+          "SEO técnico, metadatos y datos estructurados",
+          "Optimización de rendimiento y código accesible",
+          "Configuración de analítica y formulario de contacto"
+        ],
+        "fit": "Negocios listos para reemplazar un sitio anticuado o genérico por uno que genere confianza y prospectos.",
+        "cta": "Inicia un proyecto web"
+      },
+      "remake": {
+        "title": "Rediseño de sitios estáticos",
+        "statement": "Tu contenido actual, reconstruido como un sitio rápido y moderno a un precio fijo y accesible.",
+        "included": [
+          "Rediseño moderno de hasta 5 páginas",
+          "Diseño adaptable a móviles",
+          "Formulario de contacto",
+          "SEO on-page básico",
+          "Optimización de velocidad",
+          "Soporte en el lanzamiento"
+        ],
+        "fit": "Pequeños negocios con un sitio sencillo que funciona pero se ve anticuado, y que buscan una mejora rápida y económica.",
+        "cta": "Solicita un rediseño"
+      },
+      "custom": {
+        "title": "Sitios web a medida",
+        "statement": "Sitios totalmente personalizados, definidos con planificación, asesoría y revisiones en conjunto.",
+        "included": [
+          "Sesiones de descubrimiento y planificación del sitio",
+          "Apoyo en estrategia de contenido",
+          "Sistema de diseño y componentes a medida",
+          "Rondas de revisión estructuradas",
+          "Interacciones e integraciones avanzadas",
+          "Lanzamiento, capacitación y entrega"
+        ],
+        "fit": "Marcas que buscan una presencia distintiva y un socio involucrado en la estrategia, no solo en los píxeles.",
+        "cta": "Planea un sitio a medida"
+      },
+      "software": {
+        "title": "Software a medida",
+        "statement": "Herramientas creadas según cómo funciona realmente tu negocio, y no al revés.",
+        "included": [
+          "Herramientas internas y paneles de administración",
+          "Portales para clientes",
+          "Sistemas de cotización, reservas e inventario",
+          "Autenticación segura y roles",
+          "Diseño de bases de datos e integraciones de API",
+          "Mejora continua a medida que creces"
+        ],
+        "fit": "Equipos que ya superaron las hojas de cálculo o que hacen malabares con apps desconectadas para operar día a día.",
+        "cta": "Hablemos de tu software"
+      },
+      "mobile": {
+        "title": "Aplicaciones móviles",
+        "statement": "Apps pulidas para iOS, Android y web instalable que tus clientes sí querrán conservar en su pantalla de inicio.",
+        "included": [
+          "Definición del producto y flujos de UX",
+          "Desarrollo de apps multiplataforma",
+          "Progressive web apps instalables",
+          "Notificaciones push y funcionamiento sin conexión",
+          "Integración con backend y API",
+          "Guía para publicar en tiendas de apps"
+        ],
+        "fit": "Negocios que quieren un canal directo con sus clientes o una herramienta móvil para su personal en campo.",
+        "cta": "Hablemos de tu app"
+      },
+      "automation": {
+        "title": "Automatización de negocios",
+        "statement": "Delega el trabajo repetitivo para dedicar tu tiempo a los clientes, no a copiar y pegar.",
+        "included": [
+          "Captura de prospectos y enrutamiento instantáneo",
+          "Integraciones con CRM, correo y calendario",
+          "Seguimientos y recordatorios automáticos",
+          "Generación de documentos y facturas",
+          "Sincronización de datos entre tus herramientas",
+          "Dashboards y reportes sencillos"
+        ],
+        "fit": "Dueños y equipos que pierden horas cada semana en captura manual de datos, seguimientos y tareas administrativas.",
+        "cta": "Automatiza un proceso"
+      },
+      "seo": {
+        "title": "SEO y crecimiento digital",
+        "statement": "Haz que te encuentren los clientes que ya están buscando lo que ofreces.",
+        "included": [
+          "Auditoría y correcciones de SEO técnico",
+          "Búsqueda local y asesoría para Perfil de Empresa en Google",
+          "Datos estructurados (JSON-LD)",
+          "Velocidad de página y Core Web Vitals",
+          "Estructura de páginas basada en palabras clave",
+          "Configuración de analítica y Search Console"
+        ],
+        "fit": "Negocios con un buen sitio que no aparece donde debería en los resultados de búsqueda.",
+        "cta": "Mejora mi visibilidad"
+      },
+      "multilingual": {
+        "title": "Experiencias multilingües",
+        "statement": "Habla el idioma de tus clientes, con páginas, URLs y metadatos de búsqueda localizados.",
+        "included": [
+          "Rutas y URLs localizadas",
+          "Selector de idioma accesible",
+          "hreflang y metadatos por idioma",
+          "Asesoría en el flujo de traducción",
+          "Formatos adaptados a cada región",
+          "Soporte para inglés, español, chino y más"
+        ],
+        "fit": "Negocios que atienden a comunidades multilingües o que se expanden a nuevos mercados.",
+        "cta": "Hazte multilingüe"
+      },
+      "maintenance": {
+        "title": "Mantenimiento y soporte",
+        "statement": "Tu sitio se mantiene rápido, seguro y al día, sin que tengas que pensar en ello.",
+        "included": [
+          "Actualización de contenido e imágenes",
+          "Actualizaciones de dependencias y seguridad",
+          "Monitoreo de disponibilidad y rendimiento",
+          "Respaldos y recuperación",
+          "Pequeños ajustes de diseño",
+          "Soporte prioritario"
+        ],
+        "fit": "Cualquiera que prefiera dirigir su negocio en lugar de administrar un sitio web.",
+        "cta": "Elige un plan"
+      }
+    },
+    "cta": {
+      "title": "¿No sabes qué servicio te conviene?",
+      "body": "Describe el problema que quieres resolver. Te recomendaremos el camino más simple, aunque sea el paquete más pequeño."
+    }
+  },
+  "pricing": {
+    "hero": {
+      "eyebrow": "Precios",
+      "title": "Precios honestos para un trabajo premium.",
+      "intro": "Precios de partida claros para cada tipo de proyecto. Tu cotización final queda fija por escrito antes de empezar, sin facturas sorpresa."
+    },
+    "remake": {
+      "eyebrow": "Renovación accesible",
+      "title": "Rediseño de sitio estático",
+      "price": "$500",
+      "priceNote": "pago único",
+      "hosting": "+ $25/año de hosting",
+      "body": "Una renovación ágil y a precio fijo para sitios web estáticos sencillos. Reconstruimos tu contenido actual en un sitio moderno, rápido y adaptado a móviles. Sin asesorías ni ciclos de revisión: así mantenemos el precio tan bajo.",
+      "includedTitle": "Incluye",
+      "included": [
+        "Hasta 5 páginas",
+        "Adaptable a móviles",
+        "Rediseño moderno",
+        "Formulario de contacto",
+        "SEO on-page básico",
+        "Optimización de velocidad",
+        "Soporte en el lanzamiento"
+      ],
+      "excludedTitle": "No incluye",
+      "excluded": [
+        "Planificación con asesorías extensas",
+        "Redacción extensa de contenido",
+        "Múltiples rondas de revisión",
+        "Funcionalidad avanzada de backend"
+      ],
+      "cta": "Solicita un rediseño"
+    },
+    "maintenance": {
+      "eyebrow": "Siempre impecable",
+      "title": "Opciones de mantenimiento",
+      "intro": "Un sitio web necesita cuidado después del lanzamiento. Elige el plan que se ajuste a la frecuencia con que cambian las cosas en tu negocio.",
+      "monthly": {
+        "badge": "Mejor valor",
+        "title": "Mantenimiento mensual",
+        "price": "$45",
+        "unit": "/mes",
+        "body": "Una tarifa predecible y con descuento para el cuidado continuo. Ideal si actualizas horarios, promociones o contenido con frecuencia.",
+        "included": [
+          "Hasta 1 hora de cambios y actualizaciones al mes",
+          "Actualizaciones de seguridad y dependencias",
+          "Monitoreo de disponibilidad y rendimiento",
+          "Respaldos periódicos",
+          "Tiempos de respuesta prioritarios"
+        ],
+        "cta": "Empieza el plan mensual"
+      },
+      "hourly": {
+        "title": "Mantenimiento según necesidad",
+        "price": "$60",
+        "unit": "/hora",
+        "body": "Paga solo cuando necesites algo. Ideal para sitios que casi no cambian.",
+        "included": [
+          "Facturado en bloques de 30 minutos",
+          "Sin compromiso mensual",
+          "Tiempos de respuesta estándar",
+          "La misma calidad de trabajo"
+        ],
+        "cta": "Solicita una actualización"
+      },
+      "compare": "Con el plan mensual pagas $45 por una hora de trabajo que costaría $60 por separado, y además incluye monitoreo, respaldos y respuesta prioritaria. Si esperas más de un cambio al mes, el plan mensual te ahorra dinero."
+    },
+    "custom": {
+      "eyebrow": "Totalmente a medida",
+      "title": "Precios de sitios web a medida",
+      "intro": "Rangos iniciales aproximados que dependen del alcance, el número de páginas y las funciones. Precios accesibles para California por un trabajo realmente a medida.",
+      "includesTitle": "Todo sitio a medida incluye",
+      "includes": [
+        "Planificación",
+        "Asesorías",
+        "Revisiones estructuradas",
+        "Apoyo en estrategia de contenido",
+        "Diseño y desarrollo más profundamente personalizados"
+      ],
+      "tiers": {
+        "starter": {
+          "title": "Sitio web a medida Starter",
+          "range": "$750 – $1,200",
+          "body": "Un sitio enfocado y totalmente a medida para negocios nuevos o pequeños que necesitan causar una gran primera impresión.",
+          "points": [
+            "Hasta ~5 páginas a medida",
+            "Dirección visual personalizada",
+            "Formulario de captura de prospectos",
+            "Base de SEO on-page"
+          ]
+        },
+        "business": {
+          "badge": "Recomendado",
+          "title": "Sitio web a medida Business",
+          "range": "$1,500 – $2,500",
+          "body": "Un sitio completo para negocios establecidos, listos para competir con calidad.",
+          "points": [
+            "Más páginas",
+            "Páginas de servicios y ubicaciones",
+            "Animaciones avanzadas",
+            "Analítica e integraciones"
+          ]
+        },
+        "growth": {
+          "title": "Sitio web a medida Growth",
+          "range": "$3,000 – $4,500",
+          "body": "Para marcas que invierten en crecer: estrategia más profunda, contenido multilingüe e infraestructura lista para automatizar.",
+          "points": [
+            "Soporte multilingüe",
+            "CMS o herramientas de contenido",
+            "Integraciones para automatización",
+            "Optimización de conversión"
+          ]
+        }
+      },
+      "disclaimer": "Los rangos son estimaciones iniciales. Tu cotización se basa en el alcance real y se confirma antes de empezar.",
+      "cta": "Solicita una cotización a medida"
+    },
+    "software": {
+      "eyebrow": "Software y apps",
+      "title": "Software a medida, automatización y apps móviles",
+      "price": "Cotización personalizada según alcance",
+      "body": "Las automatizaciones, herramientas internas, portales de clientes y apps móviles varían mucho en complejidad. Empezamos con una breve llamada de descubrimiento y luego te entregamos una propuesta clara y detallada para que sepas exactamente qué recibes y por qué.",
+      "examples": [
+        "Automatización de procesos",
+        "Herramientas internas y dashboards",
+        "Portales para clientes",
+        "Apps móviles y web instalables"
+      ],
+      "cta": "Define mi proyecto"
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "q": "¿Cuál es la diferencia entre un rediseño y un sitio web a medida?",
+          "a": "Un rediseño reconstruye tu contenido actual con un diseño moderno a precio fijo, sin asesorías ni rondas de revisión. Un sitio web a medida incluye planificación, asesorías, apoyo en estrategia de contenido y revisiones estructuradas, así que el resultado se construye en torno a tus metas."
+        },
+        {
+          "q": "¿Piden un anticipo?",
+          "a": "Normalmente los proyectos comienzan con un anticipo y el saldo se paga en el lanzamiento. Las condiciones de pago se detallan en tu cotización por escrito."
+        },
+        {
+          "q": "¿De quién es el sitio web cuando está terminado?",
+          "a": "Tuyo. Una vez pagado el proyecto en su totalidad, el contenido y el diseño te pertenecen."
+        },
+        {
+          "q": "¿Puedo empezar con un rediseño y mejorarlo después?",
+          "a": "Sí. Muchos clientes empiezan con un rediseño y luego agregan páginas a medida, soporte multilingüe o automatización conforme crecen."
+        }
+      ]
+    }
+  },
+  "portfolio": {
+    "hero": {
+      "eyebrow": "Portafolio",
+      "title": "Proyectos que se ven a la altura y rinden igual.",
+      "intro": "Proyectos seleccionados para marcas automotrices, de lujo y de servicios. Abre cualquiera para ver el sitio en vivo."
+    },
+    "filterLabel": "Filtrar proyectos por categoría",
+    "filters": {
+      "all": "Todo",
+      "automotive": "Automotriz",
+      "services": "Servicios",
+      "personal": "Marca personal"
+    },
+    "count": "{count, plural, one {# proyecto} other {# proyectos}}",
+    "viewProject": "Ver proyecto",
+    "liveSite": "Sitio en vivo",
+    "visit": "Visitar {name}",
+    "projects": {
+      "concours-garage": {
+        "category": "Automotriz / Almacenamiento de lujo",
+        "summary": "Concepto premium de almacenamiento, detallado y servicio concierge para autos de colección y exóticos."
+      },
+      "equinox-tinting": {
+        "category": "Servicios automotrices",
+        "summary": "Sitio enfocado en conversión para polarizado de vidrios, recubrimiento cerámico y películas residenciales y comerciales."
+      },
+      "indvl-auto": {
+        "category": "Personalización automotriz",
+        "summary": "Concepto de personalización y restyling automotriz de lujo."
+      },
+      "pj-wise": {
+        "category": "Portafolio personal",
+        "summary": "Portafolio personal de ingeniería con una identidad audaz y tecnológica."
+      },
+      "ntense-car-wraps": {
+        "category": "Wraps automotrices",
+        "summary": "Sitio web de wraps vehiculares, PPF, recubrimiento cerámico y detallado."
+      },
+      "allcar": {
+        "category": "Automotriz",
+        "summary": "Proyecto web del sector automotriz."
+      },
+      "hyatt-services": {
+        "category": "Servicios",
+        "summary": "Concepto de sitio web para un negocio de servicios."
+      },
+      "debbie-motors": {
+        "category": "Especialista automotriz",
+        "summary": "Sitio web de especialista en autos de lujo y exóticos con un posicionamiento premium."
+      }
+    },
+    "cta": {
+      "title": "Tu negocio podría ser el siguiente.",
+      "body": "Ya sea un rediseño rápido o un desarrollo totalmente a medida, déjanos mostrarte cómo podría verse."
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Sobre Treasure Tech",
+      "title": "Donde la disciplina del diseño se une a la profundidad técnica.",
+      "intro": "Treasure Tech es un estudio boutique para negocios que quieren una presencia digital tan buena como el trabajo que hacen. Diseñamos, desarrollamos y damos soporte a cada proyecto nosotros mismos, desde la primera conversación hasta mucho después del lanzamiento."
+    },
+    "philosophy": {
+      "eyebrow": "Filosofía",
+      "title": "Intencionales por naturaleza.",
+      "body": "Cada elemento de una página debe ganarse su lugar. Quitamos lo que no ayuda al cliente a decidir y pulimos lo que sí hasta que se sienta natural. Esa contención es lo que hace que un sitio se sienta premium."
+    },
+    "principles": {
+      "eyebrow": "Lo que nos define",
+      "items": [
+        {
+          "title": "El diseño se une al desarrollo",
+          "body": "Las mismas personas que diseñan tu sitio también lo programan. Nada se pierde en el traspaso, y cada animación, layout e interacción sale exactamente como se pensó."
+        },
+        {
+          "title": "Por qué importa lo hecho a medida",
+          "body": "Tu sitio web suele ser la primera impresión que un cliente tiene de ti. Un desarrollo a medida transmite el mismo cuidado que pones en tu trabajo, algo que una plantilla rara vez logra."
+        },
+        {
+          "title": "Resultados por encima de la estética",
+          "body": "Que se vea bien es lo mínimo. Medimos el éxito en llamadas, reservas y consultas, y estructuramos cada página en torno a la acción que quieres que tomen tus visitantes."
+        },
+        {
+          "title": "Calidad, velocidad y rendimiento",
+          "body": "Frameworks modernos, recursos optimizados y código accesible: tu sitio es rápido, inclusivo y hecho para durar, no para rehacerse en dos años."
+        },
+        {
+          "title": "Comunicación en la que puedes confiar",
+          "body": "Plazos claros, actualizaciones sin tecnicismos y una persona real del otro lado. Siempre sabrás en qué punto está tu proyecto."
+        },
+        {
+          "title": "Boutique, no básico",
+          "body": "Trabajamos con pocos clientes a la vez. Recibes la atención de un estudio local con la capacidad de crear productos digitales serios."
+        }
+      ]
+    },
+    "approach": {
+      "eyebrow": "El enfoque",
+      "title": "Estudio pequeño. Capacidad seria.",
+      "body": "Combinamos el ojo de un diseñador con las herramientas de un desarrollador. Eso significa que el mismo estudio puede renovar un sitio de cinco páginas esta semana y diseñar la arquitectura de un portal de clientes el mes siguiente, con el mismo nivel de oficio en ambos."
+    },
+    "cta": {
+      "title": "Veamos qué podemos crear juntos.",
+      "body": "Empieza con una conversación breve. Sin presión, sin tecnicismos, solo un plan claro."
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contacto",
+      "title": "Cuéntanos qué estás construyendo.",
+      "intro": "Compártenos algunos detalles y te responderemos en un día hábil con próximos pasos honestos, un camino recomendado y un rango de precio claro."
+    },
+    "direct": {
+      "title": "¿Prefieres hablar directamente?",
+      "phoneLabel": "Teléfono",
+      "emailLabel": "Correo",
+      "responseTitle": "Qué sigue",
+      "steps": [
+        "Revisamos tus datos y te respondemos en un día hábil.",
+        "Una llamada breve para confirmar metas, alcance y plazos.",
+        "Recibes una cotización fija y por escrito. Sin compromiso."
+      ]
+    },
+    "form": {
+      "title": "Solicitud de proyecto",
+      "requiredNote": "Los campos marcados con * son obligatorios.",
+      "name": "Tu nombre",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "phoneHint": "Opcional, si prefieres una llamada.",
+      "company": "Nombre del negocio",
+      "companyHint": "Opcional",
+      "projectType": "Tipo de proyecto",
+      "projectTypePlaceholder": "Selecciona un tipo de proyecto",
+      "projectTypes": {
+        "remake": "Rediseño de sitio estático",
+        "custom": "Sitio web a medida",
+        "software": "Software a medida",
+        "mobile": "App móvil",
+        "automation": "Automatización de negocios",
+        "seo": "SEO y crecimiento",
+        "maintenance": "Plan de mantenimiento",
+        "other": "Otra cosa"
+      },
+      "services": "Servicios que necesitas",
+      "servicesHint": "Selecciona todos los que apliquen.",
+      "serviceOptions": {
+        "design": "Diseño",
+        "development": "Desarrollo",
+        "seo": "SEO",
+        "multilingual": "Multilingüe",
+        "automation": "Automatización",
+        "maintenance": "Mantenimiento"
+      },
+      "budget": "Rango de presupuesto",
+      "budgetPlaceholder": "Selecciona un rango",
+      "budgets": {
+        "under1k": "Menos de $1,000",
+        "1to2_5k": "$1,000 – $2,500",
+        "2_5to5k": "$2,500 – $5,000",
+        "5kplus": "$5,000+",
+        "unsure": "Aún no lo sé"
+      },
+      "timeline": "Plazo",
+      "timelinePlaceholder": "Selecciona un plazo",
+      "timelines": {
+        "asap": "Lo antes posible",
+        "1to3": "1–3 meses",
+        "3plus": "Más de 3 meses",
+        "flexible": "Flexible"
+      },
+      "message": "Detalles del proyecto",
+      "messagePlaceholder": "¿Qué quieres crear o mejorar? Puedes incluir enlaces a tu sitio actual.",
+      "consent": "Pueden contactarme sobre esta solicitud por correo o teléfono.",
+      "submit": "Enviar solicitud",
+      "submitting": "Enviando…",
+      "errors": {
+        "nameRequired": "Escribe tu nombre.",
+        "emailInvalid": "Escribe un correo electrónico válido.",
+        "phoneInvalid": "Escribe un número de teléfono válido.",
+        "projectTypeRequired": "Elige un tipo de proyecto.",
+        "messageShort": "Agrega un poco más de detalle (al menos 20 caracteres).",
+        "messageLong": "Tu mensaje debe tener menos de 4,000 caracteres.",
+        "consentRequired": "Confirma que podemos contactarte.",
+        "summary": "Corrige {count, plural, one {# campo} other {# campos}} a continuación."
+      },
+      "success": {
+        "title": "Solicitud recibida.",
+        "body": "Gracias, {name}. Te responderemos en un día hábil. Si es urgente, llama al {phone}.",
+        "again": "Enviar otra solicitud"
+      },
+      "failure": {
+        "title": "No pudimos enviar tu mensaje.",
+        "body": "Algo salió mal de nuestro lado. Inténtalo de nuevo o contáctanos directamente en {email} o al {phone}."
+      }
+    }
+  },
+  "footer": {
+    "statement": "Un estudio boutique de diseño y desarrollo que crea sitios web, software y automatización para negocios a los que les importan los detalles.",
+    "navTitle": "Estudio",
+    "servicesTitle": "Servicios",
+    "contactTitle": "Contacto",
+    "languageTitle": "Idioma",
+    "rights": "© {year} Treasure Tech Design & Development. Todos los derechos reservados.",
+    "backToTop": "Volver arriba",
+    "serviceLinks": [
+      "Diseño y desarrollo web",
+      "Software a medida",
+      "Aplicaciones móviles",
+      "Automatización de negocios",
+      "SEO y crecimiento digital",
+      "Experiencias multilingües"
+    ]
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Esta página tomó un camino equivocado.",
+    "body": "La página que buscas no existe o se movió.",
+    "home": "Volver al inicio"
+  },
+  "pwa": {
+    "offline": "Estás sin conexión. Es posible que parte del contenido no esté disponible."
+  }
+}
